@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*_synthetic.fasta
+/labeled_data.fasta

@@ -3,4 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 *_synthetic.fasta
-/labeled_data.fasta
+labeled_data.fasta
+notebooks/clean_sequence.fasta
+notebooks/kmer_frequencies.csv

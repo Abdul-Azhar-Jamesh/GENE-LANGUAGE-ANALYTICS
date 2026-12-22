@@ -1,5 +1,17 @@
 # Gene Language Analytics
 
+Notebook experiments that represent DNA sequences by k-mer frequencies: exploring sequence composition with visualizations, and classifying exon vs intron segments with XGBoost on 3-mer/4-mer features.
+
+## Tech
+
+Python, Jupyter, XGBoost
+
+## Notes
+
+The default run is a seeded synthetic demo for checking the pipeline end to end. Synthetic accuracy does not show biological performance; a real labelled dataset is needed before quoting classification results.
+
+---
+
 Notebook experiments that represent DNA sequences using k-mer frequencies. One workflow explores sequence composition and visualizations; another attempts exon–intron classification with XGBoost.
 
 ## Workflows
